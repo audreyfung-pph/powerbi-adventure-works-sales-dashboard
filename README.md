@@ -8,6 +8,19 @@ The dashboard provides an overview of sales performance across four key areas: e
 
 The project focuses on applying Power BI's data visualisation and interactive reporting capabilities to transform business data into an accessible and interactive reporting tool.
 
+### Power BI Features & Interactive Functionality
+
+Beyond dashboard visualisation, this project demonstrates a range of Power BI functionalities:
+
+- **Interactive Slicers & Cross-filtering:** Dynamic filtering across report visuals using slicers, with customised visual interactions.
+- **Drill-through:** Dedicated Product Detail page allowing users to explore product-level performance in greater detail.
+- **Field Parameters:** Dynamic metric selection, enabling users to switch between different performance measures within the same visual.
+- **What-if Parameters:** Adjustable price adjustment parameter to simulate changes and analyse their potential impact on product profitability.
+- **Bookmarks & Navigation:** Bookmark actions for clearing filters, displaying customer insights, and showing or hiding the slicer panel.
+- **Report Page Tooltips:** Custom tooltip page providing additional contextual information when interacting with report visuals.
+- **KPI & Gauge Visuals:** Performance tracking against business targets, including revenue, orders, and profit.
+- **Interactive Visualisations:** Map, line charts, area charts, donut charts, and dynamic tables with cross-filtering and highlighting.
+
 ## 2. Dashboard Preview
 
 The report consists of four interactive pages.
@@ -45,26 +58,13 @@ Explores customer-related metrics, including customer growth, revenue per custom
 
 Users can interact with the report to explore customer metrics and compare performance across different periods.
 
-## 3. Key Power BI Features
-
-The dashboard incorporates the following Power BI capabilities:
-
-- **KPI visualisation:** Displaying key business performance indicators through KPI cards.
-- **Interactive filtering:** Using slicers and filters to enable dynamic data exploration.
-- **Data visualisation:** Using a range of charts, tables, maps, and gauge visualisations.
-- **Conditional formatting:** Highlighting differences in product-level performance.
-- **Dynamic metric selection:** Allowing users to switch between different performance metrics.
-- **What-if parameters:** Enabling users to explore the impact of hypothetical price adjustments on profitability.
-- **Time-series analysis:** Visualising changes in business performance over time.
-- **Cross-filtering and interactivity:** Enabling users to explore relationships between different report components.
-
-## 4. Tools and Technologies
+## 3. Tools and Technologies
 
 - Microsoft Power BI Desktop
 - Power Query
 - DAX (Data Analysis Expressions)
 
-## 5. Files
+## 4. Files
 
 | File | Description |
 |---|---|
@@ -73,7 +73,7 @@ The dashboard incorporates the following Power BI capabilities:
 
 The original `.pbix` file can be downloaded and opened using Power BI Desktop to explore the interactive dashboard.
 
-## 6. Acknowledgements
+## 5. Acknowledgements
 
 This project was completed as part of the Maven Analytics course:
 
