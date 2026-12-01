@@ -1,4 +1,4 @@
-# Power BI Sales Dashboard
+# Adventure Works – Sales Performance Dashboard (Power BI)
 
 ## 1. Project Overview
 
